@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>音三｜虛擬音樂廳班會 2.1</title>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>音三｜虛擬音樂廳班會 2.2</title>
 <style>
 *{box-sizing:border-box} body{margin:0;background:#191d20;color:#f5efe5;font:15px/1.55 system-ui,sans-serif} button,input,select{font:inherit} button{cursor:pointer;border:1px solid #ffffff30;border-radius:12px;background:#353e41;color:#fff;min-height:46px;padding:9px 14px;touch-action:manipulation}button:hover,button.active{background:#a97c49;color:#fff}button:focus-visible,input:focus-visible{outline:3px solid #e7bb78}header{padding:16px 20px;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}h1{font-size:clamp(22px,4vw,32px);margin:0;font-weight:650;letter-spacing:.08em}small,.muted{color:#c2bcb1} .eyebrow{font-size:11px;letter-spacing:.23em;color:#dbb781} .views{display:flex;gap:7px;overflow:auto;padding:0 14px 12px}.views button{white-space:nowrap;flex:none}main{display:grid;grid-template-columns:minmax(0,1fr) minmax(320px,390px);gap:12px;padding:0 14px 14px}.scene{position:relative;height: min(70vh,700px);min-height:360px;border-radius:18px;overflow:hidden;background:radial-gradient(ellipse,#594638,#211c1b);border:1px solid #ffffff20}#canvas{position:absolute;inset:0;touch-action:none}#canvas canvas{display:block;width:100%;height:100%;touch-action:none}.scene-info{position:absolute;top:12px;left:12px;right:12px;pointer-events:none;display:flex;justify-content:space-between;gap:8px}.chip{background:#161a1bce;border:1px solid #ffffff20;border-radius:20px;padding:7px 12px;font-size:12px}.scene-bottom{position:absolute;bottom:12px;left:12px;right:12px;display:flex;justify-content:space-between;align-items:end;pointer-events:none}.scene-bottom button{pointer-events:auto}.panel{background:#262d30;border:1px solid #ffffff1c;border-radius:18px;padding:14px;min-width:0}.tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:5px;margin-bottom:15px}.tabs button{padding:8px 3px;font-size:13px}.tab{display:none}.tab.show{display:block}h2{font-size:19px;margin:7px 0 12px}h3{font-size:16px;margin:12px 0}label{display:block;color:#e3dacd;margin:9px 0 4px}input,select{width:100%;border:1px solid #ffffff35;border-radius:10px;background:#151b1d;color:white;padding:11px;min-height:46px} .primary{background:#b38a55;color:#171c1d;font-weight:700;border:none;width:100%;margin-top:10px}.group-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}.group-card{background:#1b2225;border-left:4px solid var(--tone);padding:10px;border-radius:9px;display:flex;justify-content:space-between;align-items:center}.group-card b{font-size:22px}.bar{height:16px;border-radius:5px;background:#111819;overflow:hidden}.bar div{height:100%;background:#d8b17b;transition:width .5s}.bar-caption{display:flex;justify-content:space-between;gap:8px;margin-top:9px}.flex{display:flex;gap:8px;flex-wrap:wrap}.flex>*{flex:1}.timer{font-size:clamp(48px,10vw,75px);font-variant-numeric:tabular-nums;text-align:center;color:#e4c18c;letter-spacing:.08em}.result{font-size:22px;padding:15px 0;color:#e7c38b;min-height:65px}.status{min-height:26px;color:#e4c18c;font-size:13px}details{margin-top:14px;border-top:1px solid #ffffff20;padding-top:10px}summary{cursor:pointer;padding:8px 0}footer{padding:0 20px 18px;font-size:12px;color:#a9a9a1}.notice{background:#1c2525;border-radius:10px;padding:10px;color:#c9d8d2;font-size:12px;margin:8px 0}#fallback{position:absolute;inset:25% 10%;text-align:center;color:#e0c4a0}#fallback[hidden]{display:none} @media(max-width:850px){main{grid-template-columns:1fr}.scene{height:48vh;min-height:290px}.panel{padding:12px}header{padding:11px 14px}.scene-info .chip{font-size:11px}.views{padding-bottom:8px}}@media(prefers-reduced-motion:reduce){*{transition:none!important}}
 .avatar-preview{display:flex;gap:8px;align-items:center;margin:10px 0;padding:10px;background:#1b2225;border-radius:12px}.avatar-preview span{font-size:32px}.wish{padding:10px;background:#1b2225;border-radius:9px;margin:7px 0;overflow-wrap:anywhere}.sync-controls{display:grid;gap:8px}.sync-controls textarea,textarea{width:100%;background:#151b1d;color:white;border:1px solid #ffffff35;border-radius:10px;padding:10px;font:inherit;resize:vertical}.roleline{font-size:12px;color:#dbb781}.scene-bottom{flex-wrap:wrap;gap:5px}.scene-bottom button{font-size:12px}button:disabled{opacity:.45;cursor:not-allowed}.agenda-row{border:1px solid #ffffff20;border-radius:10px;background:#1b2225;margin:8px 0;padding:9px}.agenda-item{display:flex;align-items:center;gap:10px;margin:0;overflow-wrap:anywhere}.agenda-item input{width:22px;min-height:22px;flex:none;accent-color:#d4ad77}.agenda-item.done span{text-decoration:line-through;opacity:.65}.agenda-actions{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0 0 32px}.agenda-actions button{font-size:12px;min-height:44px;padding:5px 9px}#agendaTitle{flex:3;min-width:0}#addAgenda{flex:1}#agendaEditor[hidden]{display:none}</style></head><body>
-<header><div><div class="eyebrow">MUSIC DEPARTMENT · JUNIOR CLASS</div><h1>音三 · 虛擬音樂廳</h1><small>班會工作台 2.1｜演奏廳集合</small></div><div class="chip" id="total">出席 0 人</div></header>
+<header><div><div class="eyebrow">MUSIC DEPARTMENT · JUNIOR CLASS</div><h1>音三 · 虛擬音樂廳</h1><small>班會工作台 2.2｜演奏廳集合</small></div><div class="chip" id="total">出席 0 人</div></header>
 <nav class="views" id="views" aria-label="視角切換"><button data-view="all" class="active">全景視角</button><button data-view="stage">舞台講台視角</button></nav>
 <main><section class="scene" aria-label="三維音樂廳"><div id="fallback">正在載入 3D 音樂廳…<br>若無網路，仍可使用右側班會功能。</div><div id="canvas"></div><div class="scene-info"><span class="chip" id="viewLabel">全景視角</span><span class="chip">單指旋轉 · 雙指縮放</span></div><div class="scene-bottom"><span class="chip" id="sceneStatus">六大主修分區</span><div class="flex"><button id="photoScene">班級大合照</button><button id="lighting">聚光燈：開</button></div></div></section>
 <aside class="panel"><div class="tabs" role="navigation"><button data-tab="attendance" class="active">報到</button><button data-tab="poll">投票</button><button data-tab="draw">抽籤</button><button data-tab="agenda">議程</button><button data-tab="social">互動</button><button data-tab="sync">連線</button></div>
@@ -12,9 +12,9 @@
 <section class="tab" id="draw"><h2>指揮棒 · 隨機輪值</h2><p class="muted">六組不重複抽取，抽完一輪可重新開始。</p><label for="duty">輪值任務</label><select id="duty"><option>畢製總召</option><option>場務輪值</option><option>發言順序</option></select><label for="drawType">抽籤對象</label><select id="drawType"><option value="group">六大主修組別</option><option value="person">已報到的個人</option></select><button class="primary" id="drawBtn">隨機抽籤</button><div class="result" id="drawResult" aria-live="polite">等待指揮棒落下</div><div id="history"></div><button id="resetDraw">重開本任務抽籤</button></section>
 <section class="tab" id="agenda"><h2>今日班會議程</h2><p id="agendaProgress" class="muted"></p><div id="agendaList"></div><div id="agendaEditor"><label for="agendaTitle">新增議程</label><div class="flex"><input id="agendaTitle" maxlength="120" placeholder="輸入本次班會討論事項"><button id="addAgenda">新增</button></div><div class="flex" style="margin-top:8px"><button id="resetAgenda">取消全部完成勾選</button><button id="newAgenda">清空議程</button></div></div><p id="agendaStatus" class="status" role="status"></p><h3>討論計時器</h3><label for="minutes">分鐘（1–60）</label><input id="minutes" type="number" min="1" max="60" value="3"><div class="timer" id="clock" role="timer">03:00</div><div class="flex"><button id="start">開始</button><button id="pause">暫停</button><button id="resetTimer">重設</button></div><p class="status" id="timerStatus" role="status"></p></section>
 <section class="tab" id="social"><h2>音樂廳互動</h2><label for="actor">我的人物</label><select id="actor"></select><div class="flex"><button data-reaction="hand">✋ 舉手</button><button data-reaction="clap">👏 鼓掌</button><button data-reaction="smile">😊 微笑</button><button data-reaction="heart">♥ 贊同</button><button data-reaction="none">取消反應</button></div><p class="status" id="reactionStatus"></p><h3>班級紀念照</h3><button id="photoToggle">全體集合／回座</button><button id="photoDownload">下載 PNG 合照</button></section>
-<section class="tab" id="sync"><h2>即時連線教室</h2><div class="notice">預設單機。主席設定 Firebase 後，各裝置輸入相同專案設定與房間代碼即可同步。請使用難猜的房間代碼，勿填真實個資。</div><div class="sync-controls"><label for="firebaseConfig">Firebase Web 設定（JSON）</label><textarea id="firebaseConfig" rows="4" placeholder='{"apiKey":"…","authDomain":"…","databaseURL":"…","projectId":"…","appId":"…"}'></textarea><label for="room">班會房間代碼（至少 12 英數字元）</label><input id="room" maxlength="64" placeholder="主席建立的私人房間代碼"><button id="connect" class="primary">建立／加入房間</button><button id="disconnect">返回單機模式</button><button id="shareRoom">複製加入網址</button><p class="status" id="syncStatus">尚未連線</p><div class="roleline" id="roleStatus"></div></div><details><summary>主席首次設定步驟與安全規則</summary><p>建立 Firebase 專案及 Web App；啟用 Authentication 的匿名登入，建立 Realtime Database（鎖定模式），確認 Authentication → Settings → Authorized domains 包含 GitHub Pages 網域，將下列規則貼入 Rules 並發布。複製 Web 設定及 databaseURL 到上方，建立新房間。第一位建立者是主席。</p><textarea id="rules" readonly rows="7"></textarea><p>學生使用加入網址，不需登入帳號。勿將私密房間網址公開。主席身分與瀏覽器匿名登入綁定，請保留瀏覽器資料。</p></details></section>
+<section class="tab" id="sync"><h2>即時連線教室</h2><p class="muted">主席建立房間，同學用代碼或加入網址進入同一場班會。</p><button class="primary" id="createRoom">建立班會（主席）</button><label for="room">班會房間代碼</label><input id="room" maxlength="16" autocapitalize="off" autocomplete="off" placeholder="輸入主席提供的 16 位代碼"><div class="sync-controls"><button id="connect">加入班會（同學）</button><button id="shareRoom" disabled>複製加入網址</button><button id="disconnect">離開房間／返回單機</button><p class="status" id="syncStatus" role="status">尚未連線</p><div class="roleline" id="roleStatus"></div></div><div class="notice">主席裝置需要維持網頁開啟並保持連線，班會資料會保存於主席的瀏覽器。請只將私人房間網址分享給同學。建議先用兩部裝置測試；校園網路可能限制點對點連線。</div></section>
 <div class="notice" id="modeNotice">單機模式｜資料保存在目前瀏覽器。可於「連線」設定多人同步。</div><details><summary>資料管理</summary><div class="flex"><button id="export">匯出 JSON</button><button id="exportText">匯出班會紀錄 TXT</button><button id="clear">清除本機紀錄</button></div><p id="storageStatus" class="status"></p></details></aside></main>
-<footer>音三班會 2.1 · 木質演奏廳｜Three.js 及多人模式需網路；單機工具可獨立使用。</footer>
+<footer>音三班會 2.2 · 木質演奏廳｜Three.js 及 PeerJS 多人模式需網路；單機工具可獨立使用。</footer>
 <script>
 const $=id=>document.getElementById(id), groups=[['鋼琴組','Piano','#e7b16e'],['聲樂組','Vocal','#c88c99'],['銅管組','Brass','#e2c26d'],['木管組','Woodwind','#79b0a1'],['弦樂組','Strings','#a5a3d9'],['擊樂組','Percussion','#c98062']];
 const defaultAgendaTitles=['導師時間','畢製籌備與分組討論','臨時動議'];
@@ -41,7 +41,7 @@ function switchView(v){if(photoMode){photoMode=false;sceneAPI?.photo(false);$('p
 $('views').onclick=e=>{const b=e.target.closest('[data-view]');if(b)switchView(b.dataset.view)};
 $('lighting').onclick=()=>{spot=!spot;$('lighting').textContent='聚光燈：'+(spot?'開':'關');sceneAPI?.refresh()};
 document.querySelectorAll('[data-tab]').forEach(b=>b.onclick=()=>{document.querySelectorAll('[data-tab]').forEach(x=>x.classList.toggle('active',x===b));document.querySelectorAll('.tab').forEach(x=>x.classList.toggle('show',x.id===b.dataset.tab))});
-function attendance(){ $('total').textContent='出席 '+data.people.length+' 人';$('counts').replaceChildren();$('roster').replaceChildren();const prev=$('voter').value;$('voter').replaceChildren();option($('voter'),'請選擇報到者','');groups.forEach((g,i)=>{const c=el('div',undefined,'group-card');c.style.setProperty('--tone',g[2]);c.append(el('span',g[0]),el('b',data.people.filter(p=>p.g===i).length));$('counts').append(c)});data.people.forEach(p=>{option($('voter'),groups[p.g][0]+' · '+p.n,p.id);const r=el('div',undefined,'bar-caption'),b=el('button','移除');b.onclick=()=>{if(confirm('移除 '+p.n+' 的報到及選票？')){data.people=data.people.filter(x=>x.id!==p.id);data.polls.forEach(q=>delete q.votes[p.id]);save();attendance();renderPoll()}};r.append(el('span',groups[p.g][0]+' · '+p.n),b);$('roster').append(r)});$('voter').value=data.people.some(p=>p.id===prev)?prev:'';sceneAPI?.refresh();socialRefresh();drawHistory()}
+function attendance(){ $('total').textContent='出席 '+data.people.length+' 人';$('counts').replaceChildren();$('roster').replaceChildren();const prev=$('voter').value;$('voter').replaceChildren();option($('voter'),'請選擇報到者','');groups.forEach((g,i)=>{const c=el('div',undefined,'group-card');c.style.setProperty('--tone',g[2]);c.append(el('span',g[0]),el('b',data.people.filter(p=>p.g===i).length));$('counts').append(c)});data.people.forEach(p=>{option($('voter'),groups[p.g][0]+' · '+p.n,p.id);const r=el('div',undefined,'bar-caption'),b=el('button','移除');b.disabled=!!(cloud&&!cloud.host);b.onclick=()=>{if(cloud&&!cloud.host)return;if(confirm('移除 '+p.n+' 的報到及選票？')){data.people=data.people.filter(x=>x.id!==p.id);data.polls.forEach(q=>delete q.votes[p.id]);save();attendance();renderPoll()}};r.append(el('span',groups[p.g][0]+' · '+p.n),b);$('roster').append(r)});$('voter').value=data.people.some(p=>p.id===prev)?prev:'';sceneAPI?.refresh();socialRefresh();drawHistory()}
 $('checkin').onclick=()=>{const n=$('nickname').value.trim(),g=+$('major').value;if(!n){$('checkStatus').textContent='請輸入學號末三碼或暱稱';return}if(data.people.some(p=>p.n===n&&p.g===g&&p.id!==(cloud?cloud.uid:$('actor').value))){$('checkStatus').textContent='這位同學已報到';return}const existing=!cloud&&data.people.find(p=>p.id===$('actor').value&&p.n===n&&p.g===g);const id=cloud?cloud.uid:existing?existing.id:Date.now().toString(36)+Math.random().toString(36).slice(2,8);if(cloud||existing)data.people=data.people.filter(p=>p.id!==id);data.people.push({id,n,g,instrument:$('instrument').value,look:+$('look').value,hair:+$('hair').value});save();attendance();$('voter').value=id;$('actor').value=id;renderPoll();$('checkStatus').textContent=n+' 報到成功！';$('nickname').value='';switchView(g);sound([523,659,784],.09)};
 function pollList(){const prev=$('question').value;$('question').replaceChildren();data.polls.forEach((p,i)=>option($('question'),p.q,i));$('question').value=prev&&data.polls[+prev]?prev:'0';renderPoll()}
 function renderPoll(){const p=data.polls[+$('question').value];if(!p)return;$('choices').replaceChildren();p.o.forEach((o,i)=>{const l=el('label'),r=document.createElement('input');r.type='radio';r.name='choice';r.value=i;r.style.cssText='width:20px;min-height:20px;vertical-align:middle;margin-right:9px';r.checked=p.votes[$('voter').value]===i;l.append(r,document.createTextNode(o));$('choices').append(l)});const group=+$('filterGroup').value;const ballots=Object.entries(p.votes).filter(([id])=>data.people.some(x=>x.id===id&&(pollMode==='total'||x.g===group)));$('bars').replaceChildren(el('h3',ballots.length+' 票 · '+(pollMode==='total'?'全班總計':groups[group][0])));p.o.forEach((o,i)=>{const count=ballots.filter(x=>x[1]===i).length,percent=ballots.length?Math.round(count/ballots.length*100):0;const title=el('div',undefined,'bar-caption');title.append(el('span',o),el('span',count+' 票 · '+percent+'%'));const bar=el('div',undefined,'bar'),fill=el('div');fill.style.width=percent+'%';bar.append(fill);$('bars').append(title,bar)});sceneAPI?.refresh()}
@@ -117,24 +117,202 @@ $('exportText').onclick=()=>{const lines=['音三班會紀錄',new Date().toLoca
 attendance();pollList();drawHistory();
 </script>
 <script>
-// The database stores individual records, not a last-writer-wins copy of the whole class.
-const rules={rules:{rooms:{"$room":{".read":"auth != null",".write":"auth != null && ((!data.exists() && newData.child('host').val() === auth.uid) || data.child('host').val() === auth.uid)",people:{"$uid":{".write":"auth != null && root.child('rooms').child($room).exists() && auth.uid === $uid",".validate":"newData.hasChildren(['id','n','g']) && newData.child('id').val() === auth.uid && newData.child('n').isString() && newData.child('n').val().length <= 24 && newData.child('g').isNumber() && newData.child('g').val() >= 0 && newData.child('g').val() <= 5"}},polls:{"$poll":{votes:{"$uid":{".write":"auth != null && auth.uid === $uid && root.child('rooms').child($room).child('people').child($uid).exists() && root.child('rooms').child($room).child('polls').child($poll).exists()",".validate":"newData.isNumber() && newData.val() >= 0 && newData.val() < 10"}}}}}}}};
-$('rules').value=JSON.stringify(rules,null,2);
-function normalize(raw){const base=seed(),{agendaPlan,...rest}=raw;return {...base,...rest,people:Object.values(raw.people||{}),polls:Object.keys(raw.polls||{}).sort((a,b)=>+a-+b).map(k=>({...raw.polls[k],o:Object.values(raw.polls[k].o||{}),votes:raw.polls[k].votes||{}})),draws:Object.fromEntries(Object.entries(raw.draws||{}).map(([k,v])=>[k,Object.values(v)])),agenda:readAgenda(raw)}}
-function packed(d){return {people:Object.fromEntries(d.people.map(p=>[p.id,p])),polls:Object.fromEntries(d.polls.map((p,i)=>[i,p])),draws:d.draws||{},agendaPlan:JSON.stringify(d.agenda),...(d.latestDraw?{latestDraw:d.latestDraw}:{}),...(d.sharedTimer?{sharedTimer:d.sharedTimer}:{})}}
-function differences(a,b,path='',out={}){if(JSON.stringify(a)===JSON.stringify(b))return out;if(a&&b&&typeof a==='object'&&typeof b==='object'){for(const k of new Set([...Object.keys(a),...Object.keys(b)]))differences(a[k],b[k],path?path+'/'+k:k,out)}else if(path)out[path]=b===undefined?null:b;return out}
-function cloudUI(){const guest=!!(cloud&&!cloud.host);for(const id of ['addPoll','resetDraw','start','pause','resetTimer','minutes'])$(id).disabled=guest;$('clear').disabled=!!cloud;$('roster').querySelectorAll('button').forEach(b=>b.disabled=guest);renderAgenda();$('voter').disabled=!!cloud;if(cloud){$('voter').value=cloud.uid;renderPoll()}$('actor').disabled=!!cloud;$('modeNotice').textContent=cloud?'多人房間｜'+(cloud.host?'主席':'同學')+' · 報到、投票、抽籤、反應與議程同步；計時器同步，鏡頭可由各裝置自由控制。':'單機模式｜資料保存在目前瀏覽器。';$('roleStatus').textContent=cloud?(cloud.host?'主席（建立者）':'同學')+' · '+$('room').value:'';drawHistory()}
-let unsubscribe=null,unsubscribeConnection=null,connectionGeneration=0,lastDraw=0,lastTimerSignature='';
+// The host owns the meeting state. Students send only their own check-in, reaction and ballot changes.
+function clone(value){return JSON.parse(JSON.stringify(value))}
+function cloudUI(){
+  const guest=!!(cloud&&!cloud.host);
+  for(const id of ['addPoll','resetDraw','start','pause','resetTimer','minutes'])$(id).disabled=guest;
+  $('clear').disabled=!!cloud;
+  $('roster').querySelectorAll('button').forEach(b=>b.disabled=guest);
+  renderAgenda();
+  $('voter').disabled=!!cloud;
+  if(cloud){$('voter').value=cloud.uid;renderPoll()}
+  $('actor').disabled=!!cloud;
+  $('modeNotice').textContent=cloud?'多人房間｜'+(cloud.host?'主席':'同學')+' · 報到、投票、抽籤、反應、議程與計時器同步。':'單機模式｜資料保存在目前瀏覽器。';
+  $('roleStatus').textContent=cloud?(cloud.host?'主席 · '+connections.size+' 部同學裝置連線':'同學')+' · '+$('room').value:'';
+  drawHistory();
+}
+let lastDraw=0,lastTimerSignature='';
 function publishTimer(){if(cloud?.host){data.sharedTimer={running:!!timer,remaining,deadline:timer?deadline:0,minutes:+$('minutes').value||3};save()}}
 for(const id of ['start','pause','resetTimer']){const original=$(id).onclick;$(id).onclick=()=>{if(cloud&&!cloud.host)return;original();publishTimer()}}
-const originalChange=$('minutes').onchange;$('minutes').onchange=()=>{if(cloud&&!cloud.host)return;originalChange();publishTimer()};
-function applySharedTimer(st){if(!st)return;const sig=JSON.stringify(st);if(sig===lastTimerSignature)return;lastTimerSignature=sig;clearInterval(timer);timer=null;$('minutes').value=st.minutes||3;remaining=st.running?Math.max(0,st.deadline-Date.now()):st.remaining;deadline=st.deadline||0;showTime();if(st.running&&remaining>0){timer=setInterval(tick,150);$('timerStatus').textContent='同步計時中'}else $('timerStatus').textContent=remaining===0?'時間到！':'已同步計時器'}
-function renderRemote(raw){if(!cloud)return;data=normalize(raw);baseline=JSON.parse(JSON.stringify(packed(data)));applySharedTimer(data.sharedTimer);attendance();pollList();socialRefresh();cloudUI();renderAgenda();const d=data.latestDraw;if(d&&d.at>lastDraw){lastDraw=d.at;switchView(d.g);if(d.id)sceneAPI?.personFocus(d.id);else sceneAPI?.flash(d.g)}}
-const fragment=new URLSearchParams(location.hash.slice(1));try{const prev=JSON.parse(localStorage.getItem('music-v2-connection')||'null');if(prev){$('firebaseConfig').value=prev.config;$('room').value=prev.room}}catch(e){}
-try{const config=fragment.get('config'),room=fragment.get('room');if(config)$('firebaseConfig').value=config;if(room)$('room').value=room;if(config&&room)document.querySelector('[data-tab=sync]').click()}catch(e){}
-$('connect').onclick=async()=>{if(cloud)return;const generation=++connectionGeneration;let cfg,code=$('room').value.trim();try{cfg=JSON.parse($('firebaseConfig').value);if(!/^[-A-Za-z0-9_]{12,64}$/.test(code)||!cfg.apiKey||!cfg.databaseURL||!cfg.projectId||!cfg.appId)throw Error('請填完整 Firebase 設定與 12–64 字元房間代碼');$('syncStatus').textContent='正在連線…';$('connect').disabled=true;const [app,auth,db]=await Promise.all(['app','auth','database'].map(x=>import('https://www.gstatic.com/firebasejs/10.12.5/firebase-'+x+'.js')));const appName='music-'+cfg.projectId;const instance=app.getApps().find(a=>a.name===appName)||app.initializeApp(cfg,appName),au=auth.getAuth(instance);await au.authStateReady();const user=au.currentUser||(await auth.signInAnonymously(au)).user,base=db.ref(db.getDatabase(instance),'rooms/'+code);let snap=await db.get(base);if(!snap.exists()){try{await db.runTransaction(base,current=>current===null?{host:user.uid,...packed(seed())}:undefined)}catch(e){}snap=await db.get(base)}if(generation!==connectionGeneration)return;if(!snap.exists())throw Error('房間建立失敗，請檢查安全規則');try{localStorage.setItem('music-v2-connection',JSON.stringify({config:$('firebaseConfig').value,room:code}))}catch(e){}localBackup=data;cloud={uid:user.uid,host:snap.val().host===user.uid,save:async()=>{const current=packed(data),delta=differences(baseline||{},current);baseline=JSON.parse(JSON.stringify(current));try{if(Object.keys(delta).length)await db.update(base,delta);$('syncStatus').textContent='已同步至房間'}catch(e){$('syncStatus').textContent='同步被拒絕：'+e.message;try{renderRemote((await db.get(base)).val())}catch(_){}}}};lastDraw=Date.now();lastTimerSignature='';resetTimer();renderRemote(snap.val());unsubscribe=db.onValue(base,s=>{if(cloud&&s.exists())renderRemote(s.val())},e=>$('syncStatus').textContent='連線錯誤：'+e.message);unsubscribeConnection=db.onValue(db.ref(db.getDatabase(instance),'.info/connected'),snap=>{if(cloud)$('syncStatus').textContent=snap.val()?'已連線 · '+code:'連線中斷，等待重新連接；請勿關閉頁面'});$('syncStatus').textContent='已連線 · '+code}catch(e){$('syncStatus').textContent='無法連線：'+e.message;$('connect').disabled=false}};
-$('disconnect').onclick=()=>{connectionGeneration++;unsubscribe?.();unsubscribe=null;unsubscribeConnection?.();unsubscribeConnection=null;if(cloud){cloud=null;clearInterval(timer);timer=null;resetTimer();data=localBackup||seed();baseline=null;attendance();pollList();socialRefresh();renderAgenda()}cloudUI();$('connect').disabled=false;$('syncStatus').textContent='已返回單機模式'};
-$('shareRoom').onclick=async()=>{if(!cloud){$('syncStatus').textContent='請先連線';return}const u=new URL(location.href);u.hash=new URLSearchParams({config:$('firebaseConfig').value,room:$('room').value}).toString();try{await navigator.clipboard.writeText(u.href);$('syncStatus').textContent='加入網址已複製，僅分享給班級'}catch(e){prompt('複製以下私人加入網址',u.href)}};
+const originalChange=$('minutes').onchange;
+$('minutes').onchange=()=>{if(cloud&&!cloud.host)return;originalChange();publishTimer()};
+function applySharedTimer(st){
+  if(!st)return;
+  const sig=JSON.stringify(st);if(sig===lastTimerSignature)return;
+  lastTimerSignature=sig;clearInterval(timer);timer=null;$('minutes').value=st.minutes||3;
+  remaining=st.running?Math.max(0,st.deadline-Date.now()):st.remaining;deadline=st.deadline||0;showTime();
+  if(st.running&&remaining>0){timer=setInterval(tick,150);$('timerStatus').textContent='同步計時中'}
+  else $('timerStatus').textContent=remaining===0?'時間到！':'已同步計時器';
+}
+function renderState(){
+  applySharedTimer(data.sharedTimer);attendance();pollList();socialRefresh();cloudUI();renderAgenda();
+  const d=data.latestDraw;
+  if(d&&d.at>lastDraw){lastDraw=d.at;switchView(d.g);if(d.id)sceneAPI?.personFocus(d.id);else sceneAPI?.flash(d.g)}
+}
+const connections=new Map();
+let peer=null,hostConnection=null,connectTimeout=null,generation=0,connecting=false,activeRoom='',pending=[],sequence=0;
+function randomToken(){return Array.from(crypto.getRandomValues(new Uint8Array(8)),n=>n.toString(16).padStart(2,'0')).join('')}
+function status(message){$('syncStatus').textContent=message}
+function setConnecting(value){
+  connecting=value;$('createRoom').disabled=value||!!cloud;$('connect').disabled=value||!!cloud;
+  $('room').readOnly=value||!!cloud;$('shareRoom').disabled=!cloud?.host;
+}
+function persistMeeting(){
+  try{localStorage.setItem('music-junior-v1',JSON.stringify(data));$('storageStatus').textContent='主席裝置已保存班會紀錄'}
+  catch(e){$('storageStatus').textContent='無法保存，請匯出班會紀錄'}
+}
+function send(conn,message){if(!conn?.open)return false;try{conn.send(message);return true}catch(e){return false}}
+function broadcast(ackConnection=null,ack=null){
+  persistMeeting();
+  for(const conn of connections.values())send(conn,{type:'state',state:clone(data),ack:conn===ackConnection?ack:null});
+  $('roleStatus').textContent='主席 · '+connections.size+' 部同學裝置連線 · '+activeRoom;
+}
+function cleanProfile(profile,id){
+  if(!profile||typeof profile.n!=='string'||!profile.n.trim()||!Number.isInteger(profile.g)||profile.g<0||profile.g>=groups.length)return null;
+  const g=profile.g;
+  return {id,n:profile.n.trim().slice(0,24),g,instrument:instruments[g].includes(profile.instrument)?profile.instrument:instruments[g][0],
+    look:[0,1,2,3].includes(profile.look)?profile.look:0,hair:[0,1,2].includes(profile.hair)?profile.hair:0,
+    reaction:['none','hand','clap','smile','heart'].includes(profile.reaction)?profile.reaction:'none',
+    reactionAt:Date.now()};
+}
+function applyStudentChanges(state,id,message){
+  if(!message||message.type!=='student'||!Number.isSafeInteger(message.seq))return;
+  if(message.profile){
+    const p=cleanProfile(message.profile,id);
+    if(p&&!state.people.some(x=>x.id!==id&&x.g===p.g&&x.n===p.n)){
+      const index=state.people.findIndex(x=>x.id===id);
+      if(index<0){if(state.people.length<120)state.people.push(p)}else state.people[index]=p;
+    }
+  }
+  if(state.people.some(p=>p.id===id)&&Array.isArray(message.votes)){
+    for(const vote of message.votes.slice(0,100)){
+      if(!vote||!Number.isInteger(vote.poll)||!Number.isInteger(vote.choice))continue;
+      const poll=state.polls[vote.poll];
+      if(poll&&vote.choice>=0&&vote.choice<poll.o.length)poll.votes[id]=vote.choice;
+    }
+  }
+}
+function studentSave(){
+  if(!hostConnection?.open){status('連線中斷，請重新加入房間');return;}
+  const id=cloud.uid,previous=baseline||{people:[],polls:[]};
+  const profile=data.people.find(p=>p.id===id),oldProfile=previous.people.find(p=>p.id===id);
+  const votes=[];
+  data.polls.forEach((p,i)=>{const v=p.votes[id];if(Number.isInteger(v)&&v!==previous.polls[i]?.votes[id])votes.push({poll:i,choice:v})});
+  const message={type:'student',seq:++sequence,votes};
+  if(profile&&JSON.stringify(profile)!==JSON.stringify(oldProfile))message.profile=clone(profile);
+  if(!message.profile&&!votes.length)return;
+  if(send(hostConnection,message)){pending.push(message);baseline=clone(data);status('正在同步…')}
+  else status('傳送失敗，請重新加入房間');
+}
+function receiveState(message){
+  if(message?.type!=='state'||!message.state||!Array.isArray(message.state.people)||!Array.isArray(message.state.polls)||!Array.isArray(message.state.agenda))return;
+  if(message.ack!==null&&message.ack!==undefined)pending=pending.filter(m=>m.seq>message.ack);
+  data=clone(message.state);
+  for(const change of pending)applyStudentChanges(data,cloud.uid,change);
+  baseline=clone(data);renderState();status(pending.length?'正在同步…':'已連線 · '+activeRoom);
+}
+function hostAccept(conn){
+  const ownGeneration=generation;
+  conn.on('open',()=>{
+    if(ownGeneration!==generation||!cloud?.host||!/^music-student-[a-f0-9]{16}$/.test(conn.peer)||connections.size>=40){conn.close();return}
+    const old=connections.get(conn.peer);if(old&&old!==conn)old.close();
+    connections.set(conn.peer,conn);broadcast();
+  });
+  conn.on('data',message=>{
+    if(ownGeneration!==generation||!cloud?.host||connections.get(conn.peer)!==conn)return;
+    if(message?.type!=='student'||!Number.isSafeInteger(message.seq))return;
+    applyStudentChanges(data,conn.peer,message);renderState();broadcast(conn,message.seq);
+  });
+  const close=()=>{if(ownGeneration===generation&&connections.get(conn.peer)===conn){connections.delete(conn.peer);if(cloud?.host)broadcast()}};
+  conn.on('close',close);conn.on('error',close);
+}
+function disconnectRoom(message='已返回單機模式'){
+  generation++;clearTimeout(connectTimeout);connectTimeout=null;
+  const wasHost=cloud?.host;
+  if(wasHost)persistMeeting();
+  const previousPeer=peer;peer=null;hostConnection=null;connections.clear();
+  if(previousPeer&&!previousPeer.destroyed)previousPeer.destroy();
+  if(cloud&&!wasHost){data=localBackup||seed();clearInterval(timer);timer=null;resetTimer();}
+  cloud=null;baseline=null;pending=[];activeRoom='';localBackup=null;
+  setConnecting(false);renderState();status(message);
+}
+let peerLibrary;
+function loadPeer(){
+  if(window.Peer)return Promise.resolve(window.Peer);
+  if(peerLibrary)return peerLibrary;
+  peerLibrary=new Promise((resolve,reject)=>{
+    const script=document.createElement('script');script.src='https://cdn.jsdelivr.net/npm/peerjs@1.5.5/dist/peerjs.min.js';
+    const timeout=setTimeout(()=>{script.remove();reject(new Error('連線程式載入逾時'))},12000);
+    script.onload=()=>{clearTimeout(timeout);window.Peer?resolve(window.Peer):reject(new Error('連線程式未載入'))};
+    script.onerror=()=>{clearTimeout(timeout);script.remove();reject(new Error('無法載入連線程式，請確認網路'))};
+    document.head.append(script);
+  }).catch(error=>{peerLibrary=null;throw error});
+  return peerLibrary;
+}
+async function openRoom(host){
+  if(connecting||cloud)return;
+  let room=host?randomToken():$('room').value.trim().toLowerCase();
+  if(!/^[a-f0-9]{16}$/.test(room)){status('請輸入主席提供的 16 位房間代碼');return}
+  $('room').value=room;activeRoom=room;setConnecting(true);status(host?'正在建立班會…':'正在加入班會…');
+  const current=++generation;
+  try{
+    const PeerClass=await loadPeer();if(current!==generation)return;
+    let guestId;
+    if(!host){
+      const key='music-peer-guest-'+room;
+      try{guestId=sessionStorage.getItem(key);if(!guestId){guestId='music-student-'+randomToken();sessionStorage.setItem(key,guestId)}}catch(e){guestId='music-student-'+randomToken()}
+    }
+    const instance=peer=new PeerClass(host?'music-room-'+room:guestId,{secure:true,debug:0});
+    connectTimeout=setTimeout(()=>{if(current===generation&&connecting)disconnectRoom('連線逾時，請確認主席在線，或改用相同 Wi-Fi 再試')},25000);
+    instance.on('error',err=>{
+      if(current!==generation)return;
+      if(cloud?.host&&!instance.destroyed&&connections.size){status('連線服務暫時異常，現有房間仍可使用');return}
+      disconnectRoom('無法連線：'+(err.type==='peer-unavailable'?'找不到班會房間，請確認代碼及主席在線':err.type||'網路錯誤'));
+    });
+    instance.on('disconnected',()=>{
+      if(current!==generation)return;
+      status('連線服務中斷，正在嘗試恢復…');try{instance.reconnect()}catch(e){}
+    });
+    if(host)instance.on('connection',hostAccept);
+    instance.on('open',id=>{
+      if(current!==generation)return;
+      if(host){
+        clearTimeout(connectTimeout);cloud={host:true,uid:id,save:()=>broadcast()};lastDraw=Date.now();lastTimerSignature='';
+        data.sharedTimer={running:!!timer,remaining,deadline:timer?deadline:0,minutes:+$('minutes').value||3};
+        setConnecting(false);renderState();broadcast();status('班會已建立，請分享代碼或加入網址');
+        return;
+      }
+      const conn=hostConnection=instance.connect('music-room-'+room,{reliable:true,serialization:'json'});
+      conn.on('data',message=>{
+        if(current!==generation||message?.type!=='state')return;
+        if(!cloud){if(!message.state||!Array.isArray(message.state.people)||!Array.isArray(message.state.polls)||!Array.isArray(message.state.agenda))return;
+          clearTimeout(connectTimeout);localBackup=data;cloud={host:false,uid:id,save:studentSave};lastDraw=Date.now();lastTimerSignature='';
+          clearInterval(timer);timer=null;resetTimer();setConnecting(false);
+        }
+        receiveState(message);
+      });
+      conn.on('close',()=>{if(current===generation)disconnectRoom('主席已離線或連線中斷，請重新加入房間')});
+      conn.on('error',()=>{if(current===generation)disconnectRoom('資料連線失敗，請重新加入房間')});
+    });
+  }catch(error){if(current===generation)disconnectRoom('無法連線：'+error.message)}
+}
+$('createRoom').onclick=()=>openRoom(true);
+$('connect').onclick=()=>openRoom(false);
+$('disconnect').onclick=()=>disconnectRoom();
+$('shareRoom').onclick=async()=>{
+  if(!cloud?.host)return;
+  const url=new URL(location.href);url.hash=new URLSearchParams({room:activeRoom}).toString();
+  try{await navigator.clipboard.writeText(url.href);status('加入網址已複製，可貼到班級 LINE 群組')}
+  catch(e){prompt('複製加入網址',url.href)}
+};
+const roomFromLink=new URLSearchParams(location.hash.slice(1)).get('room');
+if(roomFromLink&&/^[a-f0-9]{16}$/i.test(roomFromLink)){
+  $('room').value=roomFromLink.toLowerCase();
+  document.querySelector('[data-tab=sync]').click();
+  status('已帶入房間代碼，請按加入班會');
+}
+setConnecting(false);
 
 </script>
 <script type="module">
@@ -186,6 +364,6 @@ Settings → Pages → Deploy from a branch，選 main / root，儲存並等待�
 Vercel：將同一 repository 匯入 Vercel 新專案，Framework 選 Other，部署靜態網站（無建置指令）。
 取得 HTTPS 網址後，在 Chrome 網址列的分享功能選「建立 QR Code」，下載圖片。
 先用手機測試網址，再將網址或 QR Code 貼至班級 LINE 群組。
-注意：免費方案的條件可能變動。2.0 版支援 Firebase Realtime Database；首次須由主席在連線頁面完成專案設定，才能跨裝置同步。分享加入網址時請只傳給班級。
+注意：免費方案的條件可能變動。2.2 版使用 PeerJS；主席建立班會後，將私人加入網址分享給同學。分享加入網址時請只傳給班級。
 -->
 </body></html>
